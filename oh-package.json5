@@ -1,0 +1,13 @@
+{
+  "modelVersion": "5.0.5",
+  "name": "mistyarchive",
+  "version": "1.0.0",
+  "description": "迷雾档案：基于 ArkTS / ArkUI 的校园线索推理与多结局探索应用",
+  "main": "",
+  "author": "王宇涵",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "@ohos/hypium": "1.0.21"
+  }
+}

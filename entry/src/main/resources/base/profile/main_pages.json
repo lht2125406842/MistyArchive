@@ -1,0 +1,10 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/InvestigationPage",
+    "pages/ClueBoardPage",
+    "pages/VerdictPage",
+    "pages/EndingPage",
+    "pages/ArchivePage"
+  ]
+}
